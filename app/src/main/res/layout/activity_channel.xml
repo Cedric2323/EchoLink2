@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="#FFFFFF"
+    tools:context=".ChannelActivity">
+
+    <TextView
+        android:id="@+id/greetingTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        android:layout_marginBottom="32dp"
+        android:textSize="24sp"
+        android:textColor="#000000"
+        android:gravity="center"
+        tools:text="Hello cedz2, Welcome to EchoLink. Get started now." />
+
+    <VideoView
+        android:id="@+id/videoView"
+        android:layout_width="239dp"
+        android:layout_height="137dp"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/generalButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#007BFF"
+        android:text="General"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/secondaryButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#007BFF"
+        android:text="Secondary"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/misChatButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#007BFF"
+        android:text="MIS Chat"
+        android:textStyle="bold" />
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/logoutButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:backgroundTint="#FF3B30" /> <!-- A red color for distinction -->
+
+</LinearLayout>

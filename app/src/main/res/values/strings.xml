@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">EchoLink</string>
+
+    <!-- Strings for MainActivity -->
+    <string name="welcome_message">Welcome to EchoLink</string>
+    <string name="logo_description">EchoLink Logo</string>
+    <string name="tagline">Connect, Communicate, Collaborate</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+</resources>
